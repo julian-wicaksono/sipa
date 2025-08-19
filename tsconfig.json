@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+        "target": "ES2020",
+        "module": "commonjs",
+        "jsx": "react",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "moduleResolution": "node",
+        "sourceMap": true,
+        "resolveJsonModule": true,
+        "typeRoots": ["./node_modules/@types", "./src/renderer/types"],
+        "baseUrl": ".",
+        "paths": {
+            "@services/*": ["src/services/*"],
+            "@handlers/*": ["src/handlers/*"]
+        }
+    },
+    "include": ["src/**/*"]
+}
